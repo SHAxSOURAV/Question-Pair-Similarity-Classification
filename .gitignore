@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.conda/
+
+# Jupyter & tests
+.ipynb_checkpoints/
+*-checkpoint.*
+.pytest_cache/
+
+# Heavy datasets & training caches (keep repo lightweight!)
+train.csv
+glove.6B.300d.txt
+*.npz
+*.npy
+*.h5
+*.keras
+random_forest_model.pkl
+tokenizer.pkl
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Environment & secrets
+.env
+.env.*
